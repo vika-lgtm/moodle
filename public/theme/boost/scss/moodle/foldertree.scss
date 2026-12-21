@@ -78,3 +78,9 @@ $folder-tree-border-width: 2px !default;
         border-left: $folder-tree-border-width $folder-tree-border-style $folder-tree-border-color;
     }
 }
+
+/*rtl:raw:
+.foldertree [role="treeitem"][aria-expanded="false"] > p::before {
+    background-image: url('[[pix:t/collapsed_rtl]]');
+}
+*/
